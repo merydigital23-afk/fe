@@ -12,7 +12,7 @@ Esta semana se supo que Kodak va a fabricar microfilm otra vez: una película pa
 Su CEO, Jim Continenza, lo dijo así: «Estamos construyendo sobre nuestro pasado para crear nuestro futuro.»
 
 Y me quedé pensando en vos.
-Tu forma de mirar despacio quizás no está pasada de moda. Quizás es tu base.
+Eso que sos, tu verdadera esencia, mirar despacio y sentirlo todo, no pasó de moda. Es tu raíz.
 
 Esta semana, anotá tres cosas tuyas que creés viejas: algo que viviste, algo que sabés, algo que sentís. Elegí una y contala.
 
@@ -33,7 +33,7 @@ Slides (1080×1350, PNG)
 - [ ] Slide 2: qué pasó, microfilm explicado en una línea + fuente
 - [ ] Slide 3: línea de tiempo 1975 / 2012 / 2013
 - [ ] Slide 4: cita de Jim Continenza, CEO de Kodak, traducida
-- [ ] Slide 5: «Tu forma de mirar despacio quizás no está pasada de moda. Quizás es tu base.»
+- [ ] Slide 5: «Eso que sos, tu verdadera esencia, mirar despacio y sentirlo todo, no pasó de moda. Es tu raíz.»
 - [ ] Slide 6: tarea de la semana en la libreta
 - [ ] Slide 7: CTA «Comentá RAÍZ» (guía Raíz)
 
