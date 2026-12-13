@@ -92,22 +92,24 @@ body{display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px
 </head>
 <body>
 
-<!-- ============ SLIDE 1 · GANCHO ============ -->
+<!-- ============ SLIDE 1 · GANCHO (collage) ============ -->
 <section class="slide s1">
   <div data-sangra>
-    <div class="circle" style="width:560px;height:560px;background:var(--rosa);right:-170px;top:760px"></div>
-    <div class="circle" style="width:210px;height:210px;background:var(--tierra);right:300px;top:1000px"></div>
+    <div class="circle" style="width:640px;height:640px;background:var(--violeta);right:-120px;top:700px"></div>
+    <div class="circle" style="width:210px;height:210px;background:var(--rosa);left:-70px;top:760px"></div>
   </div>
   <div class="pad" style="top:80px"><span class="tag">Noticia · 8 dic 2026</span></div>
-  <div class="pad" style="top:225px">
-    <h1 class="serif">Kodak quebró en 2012.</h1>
-    <div class="hoy serif">Hoy</div>
-    <div class="vuelve serif">vuelve.
-      <svg viewBox="0 0 700 40" preserveAspectRatio="none"><path d="M6 24 C 120 6, 240 34, 380 16 S 600 28, 694 10" fill="none" stroke="#7A5BA8" stroke-width="16" stroke-linecap="round"/></svg>
+  <div class="pad" style="top:200px">
+    <h1 class="serif" style="font-size:112px;line-height:1">Kodak quebró en 2012.</h1>
+    <div class="hoy serif" style="font-size:84px;margin-top:22px">Hoy</div>
+    <div class="vuelve serif" style="font-size:210px;line-height:.9">vuelve.
+      <svg viewBox="0 0 700 40" preserveAspectRatio="none" style="bottom:-22px"><path d="M6 24 C 120 6, 240 34, 380 16 S 600 28, 694 10" fill="none" stroke="#7A5BA8" stroke-width="16" stroke-linecap="round"/></svg>
     </div>
   </div>
-  <div class="torn" style="bottom:0;height:200px;background:var(--beige)" data-torn="top"></div>
-  <div class="foot" style="color:var(--tierra)"><span>@soymarisolrojas</span><span class="arrow">→</span></div>
+  <div class="torn" style="bottom:0;height:150px;background:var(--beige)" data-torn="top"></div>
+  <img src="img/marisol_sticker.png" style="position:absolute;right:-30px;bottom:-30px;height:690px;filter:drop-shadow(0 14px 22px rgba(27,26,23,.35))">
+  <img src="img/camera_sticker.png" style="position:absolute;left:28px;bottom:70px;width:470px;transform:rotate(-7deg);filter:drop-shadow(0 14px 22px rgba(27,26,23,.4))">
+  <div class="foot" style="color:var(--tierra);justify-content:flex-start;z-index:5"><span style="background:var(--beige);padding:6px 16px;border-radius:999px">@soymarisolrojas</span></div>
 </section>
 
 <!-- ============ SLIDE 2 · QUÉ PASÓ ============ -->
