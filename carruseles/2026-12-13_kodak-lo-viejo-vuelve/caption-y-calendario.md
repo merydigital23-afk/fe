@@ -19,6 +19,7 @@ Esta semana, anotá tres cosas tuyas que creés viejas: algo que viviste, algo q
 Si querés contarla sin que sea perfecta, pero real, para ayudar a otros, comentá RAÍZ y te mando la guía.
 
 Fuente: The National (8/12/2026) y RedShark News (9/12/2026). La cita está traducida del inglés.
+Fotos: microfilm de Hym3242 (CC BY 4.0, Wikimedia Commons); cámara antigua de wirestock en Magnific. Foto mía: @soymarisolrojas.
 
 #MarcaPersonal #Sensibilidad #Propósito #Fe #CaminoVisible
 
@@ -85,3 +86,8 @@ Cómo usar este calendario
 ## Honestidad sobre las referencias
 
 El formato G02 viene del catálogo (ejemplo: @ramiro.cubria, 11.586 me gusta y 12.640 comentarios). No encontré un carrusel de Kodak con números verificables. No usé ninguna cifra de alcance para este tema.
+
+## Créditos de las imágenes (guardalos)
+- Microfilm: «MCA NYT positive silver microfilm reel in position 1B», de Hym3242, licencia CC BY 4.0, vía Wikimedia Commons. Pide atribución: ya figura en la slide 2.
+- Cámara antigua: «Antique box camera on grey table», de wirestock, banco de imágenes de Magnific (licencia gratuita, pide atribución). Va en el caption.
+- Es una cámara de cajón de estilo Brownie, pero no se ve el nombre Kodak. Pendiente: reemplazarla por tu foto de tus rollos o cámara Kodak.
