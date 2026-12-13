@@ -26,7 +26,7 @@ Fotos: microfilm de Hym3242 (CC BY 4.0); cámaras Kodak Star 500AF (CC BY 4.0) y
 ## Checklist de producción
 
 Fotos
-- [ ] Este carrusel va sin foto tuya: está resuelto con tipografía, color y formas. Si querés sumar una, la mejor ubicación es la portada o el cierre. No inventé ni generé ninguna.
+- [x] Fotos tuyas ya incluidas: tu foto en la portada y tu rollo Kodacolor (portada, slides 3 y 6). Las demás imágenes son de Wikimedia Commons con crédito. No se generó ninguna con IA.
 
 Slides (1080×1350, PNG)
 - [ ] Slide 1: gancho «Kodak quebró en 2012. Hoy vuelve.» sobre amarillo maíz
@@ -66,7 +66,7 @@ Una pieza ancla (este carrusel) y piezas que salen de ella. Vos elegís los día
 **Semana 3 · Conversación**
 | Día | Formato | Tema | Dónde |
 |---|---|---|---|
-| 17 | Reel corto | Una sola frase: «Tu forma de mirar despacio quizás es tu base» | Instagram / TikTok |
+| 17 | Reel corto | Una sola frase: «Eso que sos no pasó de moda. Es tu raíz» | Instagram / TikTok |
 | 19 | Texto | Respuestas a lo que te contaron en los comentarios | Instagram |
 | 21 | Carrusel corto | Versión de 5 slides con el resumen | Instagram |
 
@@ -92,4 +92,3 @@ El formato G02 viene del catálogo (ejemplo: @ramiro.cubria, 11.586 me gusta y 1
 - Cámaras: «Kodak Star 500AF» (cámara 35 mm de mediados de los 90, CC BY 4.0) y «Kodak Advantix F600» (cámara APS de 1999, CC BY 2.0), ambas de Matthew Paul Argall, vía Wikimedia Commons. Piden atribución: va en la slide 3 y en el caption.
 - Rollo Kodacolor 100: foto tuya, sin crédito.
 - Ya no se usan en las slides: la cámara de caja de wirestock/Magnific ni la Kodak Brownie plegable de Pavel Serkov.
-- Es una cámara de cajón de estilo Brownie, pero no se ve el nombre Kodak. Pendiente: reemplazarla por tu foto de tus rollos o cámara Kodak.
