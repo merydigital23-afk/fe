@@ -19,7 +19,7 @@ Esta semana, anotá tres cosas tuyas que creés viejas: algo que viviste, algo q
 Si querés contarla sin que sea perfecta, pero real, para ayudar a otros, comentá RAÍZ y te mando la guía.
 
 Fuente: The National (8/12/2026) y RedShark News (9/12/2026). La cita está traducida del inglés.
-Fotos: microfilm de Hym3242 (CC BY 4.0) y cámara Kodak Brownie de Pavel Serkov (CC BY-SA 4.0), ambas de Wikimedia Commons. El rollo Kodacolor y mi foto son míos: @soymarisolrojas.
+Fotos: microfilm de Hym3242 (CC BY 4.0); cámaras Kodak Star 500AF (CC BY 4.0) y Kodak Advantix F600 (CC BY 2.0) de Matthew Paul Argall; todas de Wikimedia Commons. El rollo Kodacolor y mi foto son míos: @soymarisolrojas.
 
 #MarcaPersonal #Sensibilidad #Propósito #Fe #CaminoVisible
 
@@ -89,7 +89,7 @@ El formato G02 viene del catálogo (ejemplo: @ramiro.cubria, 11.586 me gusta y 1
 
 ## Créditos de las imágenes (guardalos)
 - Microfilm: «MCA NYT positive silver microfilm reel in position 1B», de Hym3242, licencia CC BY 4.0, vía Wikimedia Commons. Pide atribución: ya figura en la slide 2.
-- Cámara: «Kodak brownie folding no.3», de Pavel Serkov, licencia CC BY-SA 4.0, vía Wikimedia Commons. Pide atribución y misma licencia si se comparte la imagen adaptada: va en la slide 3 y en el caption.
+- Cámaras: «Kodak Star 500AF» (cámara 35 mm de mediados de los 90, CC BY 4.0) y «Kodak Advantix F600» (cámara APS de 1999, CC BY 2.0), ambas de Matthew Paul Argall, vía Wikimedia Commons. Piden atribución: va en la slide 3 y en el caption.
 - Rollo Kodacolor 100: foto tuya, sin crédito.
-- (Reemplazada) La cámara de cajón de wirestock/Magnific ya no se usa en las slides.
+- Ya no se usan en las slides: la cámara de caja de wirestock/Magnific ni la Kodak Brownie plegable de Pavel Serkov.
 - Es una cámara de cajón de estilo Brownie, pero no se ve el nombre Kodak. Pendiente: reemplazarla por tu foto de tus rollos o cámara Kodak.
