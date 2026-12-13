@@ -191,7 +191,9 @@ function subsDelante(t, y0, maxW = 860) {
   const i = fraseEn(t); if (i < 0) return; const f = FR[i];
   x.textAlign = 'left'; x.textBaseline = 'alphabetic'; sombra(true);
   const font = `600 50px ${FT}`, ls = partir(f.map((p) => ({ ...p, w: p.w.toLowerCase() })), font, maxW);
-  ls.slice(0, 2).forEach((l, j) => linea(l, font, W / 2, y0 + j * 64, t, (p) => (CLAVES.has(norm(p.w)) ? AC : '#FFFFFF'), 'centro', true));
+  // sin palabra huérfana: si la última línea queda con 1 sola palabra, baja una de la línea de arriba
+  for (let k = ls.length - 1; k > 0; k--) if (ls[k].length === 1 && ls[k - 1].length >= 3) ls[k].unshift(ls[k - 1].pop());
+  ls.slice(0, 3).forEach((l, j) => linea(l, font, W / 2, y0 + j * 64, t, (p) => (CLAVES.has(norm(p.w)) ? AC : '#FFFFFF'), 'centro', true));
   sombra(false);
 }
 function ganchoDetras(capa) {
@@ -335,7 +337,7 @@ window.dibujar = function (t, capa = 'frente') {
   if (ESTILO === 'detras') {
     if (G && t < G_HASTA) return ganchoDetras(capa);
     if (capa === 'fondo') return palabraDetras(t);
-    return subsDelante(t, P.subs_y || 1500);
+    return subsDelante(t, P.subs_y || 1500, P.subs_ancho || 780);
   }
   if (ESTILO === 'notitas') {
     if (G && t < G_HASTA) return ganchoPapel();
