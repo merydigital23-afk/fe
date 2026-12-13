@@ -1,0 +1,14 @@
+{
+  "estilo": "fotos",
+  "fuente": "Anton",
+  "acento": "#F2C94C",
+  "zona_fotos": [110, 700],
+  "subs_y": 1180,
+  "gancho": { "grande": "NO HORNEES", "chica": "sin precalentar", "color_chica": "#E5484D", "hasta": 2.0 },
+  "claves": ["horno", "180", "hundido", "temperatura", "TORTA"],
+  "fotos": [
+    { "desde": 2.0, "hasta": 5.5, "imgs": ["fotos/bizcocho-hundido.jpg"] },
+    { "desde": 9.0, "hasta": 13.0, "imgs": ["fotos/termometro-horno.jpg", "fotos/perilla-180.jpg"] },
+    { "desde": 20.0, "hasta": 26.0, "imgs": ["fotos/mi-torta-1.jpg", "fotos/mi-torta-2.jpg", "fotos/mi-local.jpg"] }
+  ]
+}
