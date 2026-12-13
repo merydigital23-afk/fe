@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Carrusel · Kodak quebró en 2012. Hoy vuelve.</title>
+<style>
+/* Fuentes de tu identidad (Biblia de Marca): DM Serif Display + DM Sans. Caveat solo para la nota escrita a mano. */
+@font-face{font-family:"DM Serif Display";font-style:normal;font-weight:400;src:url("fonts/dm-serif-display-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"DM Serif Display";font-style:italic;font-weight:400;src:url("fonts/dm-serif-display-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:400;src:url("fonts/dm-sans-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:500;src:url("fonts/dm-sans-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:700;src:url("fonts/dm-sans-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Caveat";font-style:normal;font-weight:600;src:url("fonts/caveat-latin-600-normal.woff2") format("woff2")}
+
+:root{
+  /* PALETA PROVISORIA: tomada de tu Manual v5. Los HEX definitivos esperan tu aprobación. */
+  --maiz:#F6CF4A; --blanco:#FDF8EE; --beige:#EFE3CC; --tierra:#5B3E2E; --negro:#1B1A17;
+  --coral:#E8806A; --coral-claro:#F4C9B8; --rosa:#F1B8A6; --verde:#C9D8B8;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#888}
+body{display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 0}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;flex:none;font-family:"DM Sans",sans-serif;color:var(--tierra)}
+.serif{font-family:"DM Serif Display",serif;font-weight:400}
+.pad{position:absolute;left:80px;right:80px}
+.foot{position:absolute;left:80px;right:80px;bottom:62px;display:flex;justify-content:space-between;align-items:center;font-size:30px;font-weight:500;letter-spacing:.01em}
+.foot .arrow{font-size:54px;line-height:1;font-weight:400}
+.tag{display:inline-block;font-size:30px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:14px 28px;border-radius:999px}
+.src{font-size:30px;font-weight:500;line-height:1.3}
+.mk{background:linear-gradient(transparent 52%,var(--maiz) 52%,var(--maiz) 94%,transparent 94%);padding:0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.circle{position:absolute;border-radius:50%}
+.torn{position:absolute;left:0;right:0}
+
+/* 1 · amarillo maíz */
+.s1{background:var(--maiz)}
+.s1 .tag{background:var(--tierra);color:var(--blanco)}
+.s1 h1{font-size:146px;line-height:.98;color:var(--negro);letter-spacing:-.01em}
+.s1 .hoy{font-size:118px;line-height:1;color:var(--tierra);margin-top:34px}
+.s1 .vuelve{font-size:262px;line-height:.9;font-style:italic;color:var(--negro);position:relative;display:inline-block}
+.s1 .vuelve svg{position:absolute;left:0;bottom:-26px;width:100%;height:40px;overflow:visible}
+
+/* 2 · blanco cálido */
+.s2{background:var(--blanco)}
+.s2 .tag{background:var(--coral-claro);color:var(--tierra)}
+.s2 h2{font-size:122px;line-height:1.02;color:var(--tierra)}
+.s2 h2 em{color:var(--coral);font-style:italic}
+.s2 .body{font-size:54px;line-height:1.25;font-weight:500;color:var(--negro)}
+.s2 .mini{font-size:40px;line-height:1.3;color:var(--tierra)}
+
+/* 3 · marrón tierra */
+.s3{background:var(--tierra);color:var(--blanco)}
+.s3 .tag{background:var(--maiz);color:var(--negro)}
+.s3 .row{display:flex;gap:44px;align-items:flex-start}
+.s3 .year{font-size:150px;line-height:.9;color:var(--maiz);width:380px;flex:none}
+.s3 .what{font-size:50px;line-height:1.25;font-weight:500;padding-top:8px}
+.s3 .what small{display:block;font-size:44px;font-weight:400;opacity:.92;margin-top:14px}
+
+/* 4 · beige */
+.s4{background:var(--beige)}
+.s4 .tag{background:var(--tierra);color:var(--blanco)}
+.s4 .qmark{font-size:420px;line-height:.6;color:var(--coral)}
+.s4 blockquote{font-size:92px;line-height:1.08;color:var(--tierra)}
+.s4 .who{font-size:46px;font-weight:700;color:var(--negro)}
+.s4 .who span{font-weight:500;color:var(--tierra)}
+
+/* 5 · coral claro */
+.s5{background:var(--coral-claro)}
+.s5 .tag{background:var(--blanco);color:var(--tierra)}
+.s5 .big{font-size:112px;line-height:1.05;color:var(--negro)}
+.s5 .base{font-size:112px;line-height:1.1;font-style:italic;color:var(--negro);white-space:nowrap}
+
+/* 6 · blanco cálido + nota */
+.s6{background:var(--blanco)}
+.s6 .tag{background:var(--maiz);color:var(--negro)}
+.s6 h2{font-size:132px;line-height:1;color:var(--tierra)}
+.s6 .lead{font-size:52px;line-height:1.25;font-weight:500;color:var(--negro)}
+.paper{position:absolute;left:150px;width:800px;height:440px;background:#fff;transform:rotate(-1.6deg);box-shadow:0 18px 40px rgba(91,62,46,.22);
+  background-image:linear-gradient(to right,transparent 76px,var(--coral) 76px,var(--coral) 79px,transparent 79px),repeating-linear-gradient(to bottom,transparent 0,transparent 98px,#cfd8e6 98px,#cfd8e6 100px);
+  background-position:0 0,0 40px;padding:58px 40px 0 110px}
+.paper p{font-family:"Caveat",cursive;font-weight:600;font-size:76px;line-height:100px;color:var(--tierra);white-space:nowrap}
+.tape{position:absolute;left:50%;top:-34px;width:230px;height:76px;margin-left:-115px;background:rgba(246,207,74,.82);transform:rotate(3deg)}
+
+/* 7 · marrón tierra, cierre */
+.s7{background:var(--tierra);color:var(--blanco)}
+.s7 .tag{background:var(--blanco);color:var(--tierra)}
+.s7 .pre{font-size:52px;line-height:1.2;font-weight:500}
+.s7 .coment{font-size:150px;line-height:1;color:var(--blanco)}
+.s7 .box{display:inline-block;background:var(--maiz);color:var(--tierra);font-size:260px;line-height:1;padding:30px 60px 18px;transform:rotate(-2.2deg);box-shadow:14px 14px 0 var(--coral)}
+.s7 .post{font-size:60px;line-height:1.2;font-weight:500}
+.s7 .sub{font-size:38px;line-height:1.3;opacity:.9}
+</style>
+</head>
+<body>
+
+<!-- ============ SLIDE 1 · GANCHO ============ -->
+<section class="slide s1">
+  <div data-sangra>
+    <div class="circle" style="width:560px;height:560px;background:var(--rosa);right:-170px;top:760px"></div>
+    <div class="circle" style="width:210px;height:210px;background:var(--tierra);right:300px;top:1000px"></div>
+  </div>
+  <div class="pad" style="top:80px"><span class="tag">Noticia · 8 dic 2026</span></div>
+  <div class="pad" style="top:225px">
+    <h1 class="serif">Kodak quebró en 2012.</h1>
+    <div class="hoy serif">Hoy</div>
+    <div class="vuelve serif">vuelve.
+      <svg viewBox="0 0 700 40" preserveAspectRatio="none"><path d="M6 24 C 120 6, 240 34, 380 16 S 600 28, 694 10" fill="none" stroke="#E8806A" stroke-width="16" stroke-linecap="round"/></svg>
+    </div>
+  </div>
+  <div class="torn" style="bottom:0;height:200px;background:var(--beige)" data-torn="top"></div>
+  <div class="foot" style="color:var(--tierra)"><span>Marisol Rojas · Camino Visible</span><span class="arrow">→</span></div>
+</section>
+
+<!-- ============ SLIDE 2 · QUÉ PASÓ ============ -->
+<section class="slide s2">
+  <div data-sangra>
+    <div class="circle" style="width:420px;height:420px;background:var(--maiz);right:-140px;top:-120px"></div>
+  </div>
+  <div class="pad" style="top:80px"><span class="tag">Qué pasó</span></div>
+  <div class="pad" style="top:250px">
+    <h2 class="serif">Kodak vuelve a fabricar <em>microfilm.</em></h2>
+  </div>
+  <div class="pad" style="top:760px">
+    <p class="body">Es una película para guardar documentos lejos de los ciberataques.</p>
+    <p class="mini" style="margin-top:40px">Llega en 2027, con el socio británico Genus.</p>
+  </div>
+  <div class="pad src" style="bottom:170px;border-top:3px solid var(--tierra);padding-top:22px">Fuente: The National · 8 de diciembre de 2026</div>
+  <div class="foot"><span>Marisol Rojas · Camino Visible</span><span class="arrow">→</span></div>
+</section>
+
+<!-- ============ SLIDE 3 · LA CAÍDA ============ -->
+<section class="slide s3">
+  <div data-sangra>
+    <div class="circle" style="width:360px;height:360px;background:#7a5640;left:-150px;bottom:-110px"></div>
+  </div>
+  <div class="pad" style="top:80px"><span class="tag">Lo que le pasó</span></div>
+  <div class="pad" style="top:240px">
+    <div class="row">
+      <div class="year serif">1975</div>
+      <div class="what">Un empleado de Kodak inventó la primera cámara digital.<small>La empresa no supo ver lo que venía.</small></div>
+    </div>
+    <div class="row" style="margin-top:96px">
+      <div class="year serif">2012</div>
+      <div class="what">Se declaró en quiebra.</div>
+    </div>
+    <div class="row" style="margin-top:96px">
+      <div class="year serif">2013</div>
+      <div class="what">Salió de la quiebra.</div>
+    </div>
+  </div>
+  <div class="foot"><span>Marisol Rojas · Camino Visible</span><span class="arrow">→</span></div>
+</section>
+
+<!-- ============ SLIDE 4 · LA CITA DEL CEO ============ -->
+<section class="slide s4">
+  <div data-sangra>
+    <div class="circle" style="width:300px;height:300px;background:var(--verde);right:-90px;bottom:230px"></div>
+  </div>
+  <div class="pad" style="top:80px"><span class="tag">Lo que dijo su CEO</span></div>
+  <div class="pad serif qmark" style="top:210px">“</div>
+  <div class="pad" style="top:420px">
+    <blockquote class="serif">Estamos construyendo sobre <span class="mk">nuestro pasado</span> para crear nuestro futuro.</blockquote>
+  </div>
+  <div class="pad" style="top:1010px">
+    <p class="who">Jim Continenza <span>· CEO de Kodak</span></p>
+    <p class="src" style="margin-top:20px">Traducido del inglés · The National, 8/12/2026</p>
+  </div>
+  <div class="foot"><span>Marisol Rojas · Camino Visible</span><span class="arrow">→</span></div>
+</section>
+
+<!-- ============ SLIDE 5 · PARA VOS ============ -->
+<section class="slide s5">
+  <div data-sangra>
+    <div class="circle" style="width:420px;height:420px;background:var(--maiz);right:-140px;bottom:-150px"></div>
+  </div>
+  <div class="pad" style="top:80px"><span class="tag">Con vos puede pasar parecido</span></div>
+  <div class="pad" style="top:250px">
+    <p class="big serif">Tu forma de mirar despacio quizás no está pasada de moda.</p>
+    <p class="base serif" style="margin-top:64px"><span class="mk">Quizás es tu base.</span></p>
+  </div>
+  <div class="foot"><span>Marisol Rojas · Camino Visible</span><span class="arrow">→</span></div>
+</section>
+
+<!-- ============ SLIDE 6 · ESTA SEMANA ============ -->
+<section class="slide s6">
+  <div data-sangra>
+    <div class="circle" style="width:400px;height:400px;background:var(--verde);right:-150px;top:-100px"></div>
+  </div>
+  <div class="pad" style="top:80px"><span class="tag">Para esta semana</span></div>
+  <div class="pad" style="top:215px">
+    <h2 class="serif">Anotá tres cosas.</h2>
+    <p class="lead" style="margin-top:26px">Tres cosas tuyas que creés viejas. Después, elegí una y contala.</p>
+  </div>
+  <div class="paper" style="top:690px">
+    <div class="tape"></div>
+    <p>1 · algo que viví</p>
+    <p>2 · algo que sé</p>
+    <p>3 · algo que siento</p>
+  </div>
+  <div class="foot"><span>Marisol Rojas · Camino Visible</span><span class="arrow">→</span></div>
+</section>
+
+<!-- ============ SLIDE 7 · CIERRE (CTA) ============ -->
+<section class="slide s7">
+  <div data-sangra>
+    <div class="circle" style="width:520px;height:520px;background:var(--maiz);right:-200px;bottom:-200px"></div>
+    <div class="circle" style="width:200px;height:200px;background:var(--rosa);right:230px;bottom:150px"></div>
+  </div>
+  <div class="pad" style="top:80px"><span class="tag">Guía Raíz</span></div>
+  <div class="pad" style="top:215px">
+    <p class="pre">Si querés ordenar eso que ya tenés,</p>
+    <p class="coment serif" style="margin-top:36px">Comentá</p>
+    <div style="margin-top:34px"><span class="box serif">RAÍZ</span></div>
+    <p class="post" style="margin-top:56px">y te mando la guía.</p>
+    <p class="sub" style="margin-top:22px;max-width:700px">Al final de la guía te invito a conversar conmigo por mensaje privado.</p>
+  </div>
+  <div class="foot"><span>Marisol Rojas · Camino Visible</span><span></span></div>
+</section>
+
+<script>
+/* Borde de papel rasgado, determinista (misma forma cada vez que se exporta) */
+(function(){
+  var seed=7; function rnd(){seed=(seed*9301+49297)%233280;return seed/233280;}
+  document.querySelectorAll('[data-torn]').forEach(function(el){
+    var pts=['0% 100%'], x=0;
+    while(x<=100){ pts.push(x.toFixed(1)+'% '+(4+rnd()*20).toFixed(0)+'px'); x+=2.2+rnd()*2.4; }
+    pts.push('100% 0px'); pts.push('100% 100%');
+    el.style.clipPath='polygon('+pts.join(',')+')';
+  });
+})();
+</script>
+</body>
+</html>

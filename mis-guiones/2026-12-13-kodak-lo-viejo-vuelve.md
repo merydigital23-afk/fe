@@ -109,4 +109,4 @@ Contraste con otros guiones de la sesión: es el primero, no hay con qué contra
 
 - Mostrarte la captura del titular antes de meterla en el video (tu Sistema Audiovisual v2 lo pide).
 - Elegir el acento de color de la palabra VUELVE.
-- Confirmar si querés nombrar al CEO (Jim Continenza) o dejar «su director ejecutivo».
+- CEO: confirmaste nombrarlo. En el carrusel figura como Jim Continenza, CEO de Kodak (cita traducida; The National, 8/12/2026).
