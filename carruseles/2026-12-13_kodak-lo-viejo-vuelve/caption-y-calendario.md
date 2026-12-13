@@ -1,6 +1,6 @@
 # Carrusel · Kodak quebró en 2012. Hoy vuelve.
 
-Formato: G02 Noticia, armado en tu identidad (HEX provisorios, esperan tu aprobación).
+Formato: G02 Noticia, armado en tu identidad (HEX provisorios, esperan tu aprobación; acento violeta; usuario @soymarisolrojas).
 Medida: 1080×1350 (PNG a 2160×2700). Orden: slide-01 a slide-07.
 
 ## Caption sugerido
@@ -16,7 +16,7 @@ Tu forma de mirar despacio quizás no está pasada de moda. Quizás es tu base.
 
 Esta semana, anotá tres cosas tuyas que creés viejas: algo que viviste, algo que sabés, algo que sentís. Elegí una y contala.
 
-Si querés ordenar eso que ya tenés, comentá RAÍZ y te mando la guía.
+Si querés contarla sin que sea perfecta, comentá EMPEZAR y te mando la guía «Esto no necesita ser perfecto».
 
 Fuente: The National (8/12/2026) y RedShark News (9/12/2026). La cita está traducida del inglés.
 
@@ -34,12 +34,11 @@ Slides (1080×1350, PNG)
 - [ ] Slide 4: cita de Jim Continenza, CEO de Kodak, traducida
 - [ ] Slide 5: «Tu forma de mirar despacio quizás no está pasada de moda. Quizás es tu base.»
 - [ ] Slide 6: tarea de la semana en la libreta
-- [ ] Slide 7: CTA «Comentá RAÍZ»
+- [ ] Slide 7: CTA «Comentá EMPEZAR» (guía «Esto no necesita ser perfecto»)
 
 Antes de publicar
 - [ ] Confirmar o ajustar los colores (HEX provisorios)
-- [ ] Tener lista la guía Raíz para mandar a quien comente
-- [ ] Revisar que el nombre que aparece abajo («Marisol Rojas · Camino Visible») sea como querés mostrarlo, o cambiarlo por tu @
+- [ ] Tener a mano el PDF «Esto no necesita ser perfecto» para mandarlo a quien comente EMPEZAR
 - [ ] Subir los PNG en orden como carrusel
 - [ ] Caption copiado arriba
 
@@ -51,7 +50,7 @@ Una pieza ancla (este carrusel) y piezas que salen de ella. Vos elegís los día
 | Día | Formato | Tema | Dónde |
 |---|---|---|---|
 | 1 | Carrusel | Kodak quebró en 2012. Hoy vuelve. | Instagram |
-| 2 | Historias (3) | Una captura de la noticia + «¿qué te dice esto?» + invitación a comentar RAÍZ | Instagram |
+| 2 | Historias (3) | Una captura de la noticia + «¿qué te dice esto?» + invitación a comentar EMPEZAR | Instagram |
 | 3 | Reel (el guion ya escrito) | «Kodak quebró en 2012. Ahora vuelve a fabricar lo viejo.» | Instagram / TikTok / YouTube Shorts |
 | 5 | Texto | Qué anotaste vos en tus tres cosas «viejas» | Instagram |
 | 7 | Historia con pregunta | ¿Cuál de las tres elegirías contar? | Instagram |

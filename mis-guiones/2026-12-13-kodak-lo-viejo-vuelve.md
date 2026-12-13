@@ -7,7 +7,7 @@ Hecho el 13/12/2026 · Camino: B (noticia) · Voz: sin calibrar — guion en reg
 - **Rubro:** mentoría de marca personal para personas sensibles con fe en Dios y propósito.
 - **Qué vendés:** Mentoría Camino Visible (6 sesiones 1:1 en 30 días, Método Raíz).
 - **A quién:** personas con fe que ya saben su propósito pero no se animan a mostrarse.
-- **Acción que pedís:** comentar **RAÍZ** → reciben la guía; la guía cierra invitando a conversar por mensaje privado sobre la mentoría.
+- **Acción que pedís:** comentar **EMPEZAR** → reciben la guía «Esto no necesita ser perfecto». (Antes decía RAÍZ; Marisol aclaró que esa guía todavía no existe.)
 - **Duración:** unos 45 s a ritmo ágil (134 palabras, 3 palabras por segundo).
 - **Pilar de valor:** 5 · Actualidad. Una noticia reciente que trae datos que tu público no tiene. Riesgo: Kodak no es tu nicho, así que el puente es «Con vos puede pasar parecido».
 - **Pilar de tu marca:** Identificación (lo que soy).
@@ -19,7 +19,7 @@ Hecho el 13/12/2026 · Camino: B (noticia) · Voz: sin calibrar — guion en reg
 
 ## LOS 9 CRITERIOS (dentro de tu rubro)
 
-1 ✓ La entiende alguien que no sabe nada de fotografía · 2 ✓ Invita a comentar (RAÍZ y «¿qué cosa tuya creés vieja?») · 3 ⚠ Sin referencia de video verificada · 4 ✓ Plausible que se guarde y se pague (sin dato) · 5 ✓ «Lo mío quedó viejo» es tu creencia limitante «Mi historia no es interesante» · 6 ✓ «Microfilm» traducido en la misma frase · 7 ✓ De «lo mío quedó viejo» a «puede ser mi base» · 8 ✓ Un papel y 30 segundos · 9 ✓ Giro propio: noticia de tecnología llevada a identidad.
+1 ✓ La entiende alguien que no sabe nada de fotografía · 2 ✓ Invita a comentar (EMPEZAR y «¿qué cosa tuya creés vieja?») · 3 ⚠ Sin referencia de video verificada · 4 ✓ Plausible que se guarde y se pague (sin dato) · 5 ✓ «Lo mío quedó viejo» es tu creencia limitante «Mi historia no es interesante» · 6 ✓ «Microfilm» traducido en la misma frase · 7 ✓ De «lo mío quedó viejo» a «puede ser mi base» · 8 ✓ Un papel y 30 segundos · 9 ✓ Giro propio: noticia de tecnología llevada a identidad.
 
 ## FICHA DEL GANCHO (0-3 s)
 
@@ -57,14 +57,14 @@ Decís: «Con vos puede pasar parecido. Tu forma de mirar despacio quizás no es
 Se muestra: escribís tres renglones a mano en un papel y rodeás uno con un círculo.
 
 **[38-45 s] CTA**
-Decís: «Si querés ordenar eso que ya tenés, comentá RAÍZ y te mando la guía.»
-Se muestra: vos a cámara, sonriendo; texto en pantalla «Comentá RAÍZ».
+Decís: «Si querés contarla sin que sea perfecta, comentá EMPEZAR y te mando la guía.»
+Se muestra: vos a cámara, sonriendo; texto en pantalla «Comentá EMPEZAR».
 
 ## CAPTION
 
 Kodak salió de la quiebra en 2013 y, trece años después, anuncia ocho productos de microfilm para 2027. Según RedShark News (9/12/2026), puede durar hasta 500 años si se guarda bien.
 Lo que dejaste atrás quizás sea justo lo que mejor sabés hacer.
-Comentá RAÍZ y te mando la guía. Al final te invito a conversar conmigo, por si querés dar un paso más.
+Comentá EMPEZAR y te mando la guía «Esto no necesita ser perfecto».
 
 ## 🔁 PASE DE REESCRITURA
 
@@ -100,7 +100,7 @@ Contraste con otros guiones de la sesión: es el primero, no hay con qué contra
 - ✓ No copié el tema ni las frases de ninguna referencia · La noticia tiene link y fecha leídos en la página
 - ✓ Todo el vocabulario es de tu rubro y de tu voz (voseo; sin «viral», «algoritmo», «conversión», «funnel»)
 - ✓ No inventé cifras, testimonios ni casos. El hueco que queda es la referencia de video con vistas, marcada [REFERENCIA A CONFIRMAR]
-- ✓ El CTA lleva a lo que vendés, con la acción que elegiste (comentar RAÍZ)
+- ✓ El CTA lleva a lo que vendés, con la acción que elegiste (comentar EMPEZAR)
 - ✓ Pilar declarado · estructura elegida entre 3 · primer y sobredimensión presentes
 - ✓ Bloque 🔁 PASE DE REESCRITURA con números · Chequeo Neuro corrido
 - ✓ Ninguna frase recogida de una tabla de la skill · cero kill-list en el guion final
