@@ -7,8 +7,9 @@
    El link nunca va en el carrusel ni en el caption.
 
 ## Antes de publicar
-- Slide 6: el ejemplo «Ayudo a mujeres sensibles con fe a mostrarse sin perder su esencia.» es un borrador. Cambialo por tu frase real si querés (se edita en `carrusel.html`).
-- Las fotos (hoja cuadriculada, cuaderno, manos con brote) son de Freepik. Por eso el caption dice «Fotos: Freepik».
+- Slide 4 lleva tu foto recortada (estilo collage, borde blanco). Es una foto tuya real, sin IA. Si querés otra, se cambia `fotos/marisol.png`.
+- Slide 6: el ejemplo usa tu frase («Acompaño a mujeres sensibles con propósito y fe en Dios a hacer visible lo que llevan dentro»), un poco más corta que la completa para que entre.
+- Las fotos (hoja cuadriculada, cuaderno, manos con brote) son de Freepik; tu foto no. Por eso el caption dice «Fotos: Freepik».
 - Si preferís fotos tuyas (tu libreta, tus manos con una planta), se reemplazan en la carpeta `fotos/`.
 
 ## Archivos
