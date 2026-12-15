@@ -1,8 +1,11 @@
-# Carrusel · Desafío Semilla 2027 (para subir el 15/12)
+# Desafío Semilla 2027
 
-- `slide-01.png` … `slide-07.png`: súbelos en ese orden. La **portada (slide 1) es provisoria**: en `portadas/` están las 3 opciones (A, B, C). Cuando elijas, se reemplaza.
-- `caption-para-copiar.txt`: caption listo para pegar.
-- Fechas confirmadas: del 28 de diciembre al 1 de enero (en la slide 7 y en el caption).
-- Pendiente de confirmar: que los textos de cada paso coincidan con tus PDFs del Drive.
-- El link del grupo no aparece en ningún lado: solo "escribime SEMILLA".
-- No se publicó nada.
+## Versión final para subir: carpeta `historia/` (storytelling)
+- `historia/slide-01.png` … `slide-07.png`: súbelos en orden.
+- `historia/caption-para-copiar.txt`: caption listo.
+- Estructura: situación (portada) → lo que hay detrás → consecuencia → qué cambió → solución para hacer hoy → el desafío juntas → comentá SEMILLA.
+- Fechas confirmadas: 28 de diciembre al 1 de enero. Llamada a la acción: comentar SEMILLA. El link del grupo no aparece en público.
+
+## Otras piezas guardadas
+- Carpeta raíz (`slide-01..07.png`): versión "5 pasos", una slide por paso. Sirve para otro carrusel o historias.
+- `portadas/`: 3 opciones de portada de la versión "5 pasos".
