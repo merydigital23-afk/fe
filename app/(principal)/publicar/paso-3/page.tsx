@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
 import { estadoInicial, usePublicar } from "../publicar-context";
@@ -95,18 +96,25 @@ export default function PublicarPaso3() {
           <div className="flex flex-col items-center gap-3 rounded-lg border border-sand bg-beige px-5 py-8">
             <p className="font-display text-2xl font-semibold text-olive">¡Publicado!</p>
             <p className="text-sm text-earth/80">
-              Tu publicación &ldquo;{estado.titulo}&rdquo; ya está cargada. Explorar
-              todavía no está construido para mostrarla, pero ya vive en la base de
-              datos.
+              Tu publicación &ldquo;{estado.titulo}&rdquo; ya está cargada y visible en
+              Explorar.
             </p>
           </div>
-          <button
-            type="button"
-            onClick={publicarOtra}
-            className="flex h-12 items-center justify-center rounded-full bg-terracotta px-6 text-base font-semibold text-cream transition-colors hover:bg-terracotta/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta focus-visible:ring-offset-2 focus-visible:ring-offset-cream"
-          >
-            Publicar otra
-          </button>
+          <div className="flex gap-3">
+            <button
+              type="button"
+              onClick={publicarOtra}
+              className="flex h-12 items-center justify-center rounded-full bg-terracotta px-6 text-base font-semibold text-cream transition-colors hover:bg-terracotta/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta focus-visible:ring-offset-2 focus-visible:ring-offset-cream"
+            >
+              Publicar otra
+            </button>
+            <Link
+              href="/inicio"
+              className="flex h-12 items-center justify-center rounded-full border border-sand px-6 text-base font-semibold text-earth transition-colors hover:bg-beige focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta"
+            >
+              Ir al inicio
+            </Link>
+          </div>
         </div>
       </main>
     );

@@ -52,7 +52,7 @@ export default function LoginPage() {
       return;
     }
 
-    router.push("/perfil");
+    router.push("/inicio");
   }
 
   return (

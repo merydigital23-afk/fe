@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { createClient } from "@/lib/supabase/client";
 
 function traducirErrorPerfil(mensaje: string): string {
@@ -100,10 +101,13 @@ export default function CompletarPerfilPage() {
             <p className="font-display text-2xl font-semibold text-olive">
               ¡Perfil guardado!
             </p>
-            <p className="text-sm text-earth/80">
-              Ya quedaste registrado en CrespoTrueké. Las próximas pantallas
-              (Inicio, Explorar) todavía no están construidas.
-            </p>
+            <p className="text-sm text-earth/80">Ya quedaste registrado en CrespoTrueké.</p>
+            <Link
+              href="/inicio"
+              className="mt-2 flex h-11 items-center justify-center rounded-full bg-terracotta px-6 text-sm font-semibold text-cream transition-colors hover:bg-terracotta/90"
+            >
+              Ir al inicio
+            </Link>
           </div>
         ) : (
           <>
