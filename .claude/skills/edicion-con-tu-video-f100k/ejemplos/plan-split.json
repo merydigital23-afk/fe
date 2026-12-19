@@ -1,0 +1,17 @@
+{
+  "estilo": "split",
+  "fuente": "Bebas Neue",
+  "acento": "#F2C94C",
+  "encuadre_y": 0.1,
+  "gancho": { "grande": "TU BIZCOCHO", "chica": "se hunde por esto", "color_chica": "#E5484D", "hasta": 2.0 },
+  "claves": ["horno", "180", "hundido", "temperatura", "TORTA"],
+  "completa": [[14.2, 16.0]],
+  "pasos": {
+    "desde": 18.5, "hasta": 27.0, "titulo": "3 pasos",
+    "items": [
+      { "t": 18.6, "texto": "Precalienta 15 minutos" },
+      { "t": 21.3, "texto": "No abras la puerta" },
+      { "t": 24.0, "texto": "Prueba con un palillo" }
+    ]
+  }
+}
