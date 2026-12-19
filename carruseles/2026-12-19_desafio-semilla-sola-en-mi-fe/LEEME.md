@@ -5,4 +5,4 @@ Identidad: marrón, maíz, oliva y crema, con la plantita; fotos reales de Maris
 Nombre del grupo confirmado: «Despierta tu voz».
 Para cambiarlo: editá `carrusel.html` (slide 8) y el caption, y volvé a exportar con build.js.
 
-Detalle: una ramita de lavanda dibujada (toque sutil del violeta de la marca) en los slides 6 y 9.
+Detalle: una ramita de lavanda dibujada (toque sutil del violeta de la marca) en los slides 6 y 9. Y unas estrellitas chicas junto a «los logros» (slides 2 y 6).
