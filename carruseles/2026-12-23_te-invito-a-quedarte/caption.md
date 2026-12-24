@@ -6,7 +6,7 @@ Soy Marisol, mentora de marca personal para mujeres sensibles, con fe y propósi
 
 Por mucho tiempo viví sin un propósito. Sentía un vacío y nada me llenaba, hasta que viví la depresión. Conocí a Jesús a través de la Biblia que heredé de mi papá y ahí mi propósito me fue entregado.
 
-Hoy veo mi valor: mi sensibilidad y mi empatía. Y te acompaño con el Método Raíz: 4 pasos para mostrarte con orden, sin dejar de lado tu sensibilidad ni quién sos.
+Hoy veo mi valor: mi sensibilidad y mi empatía. El hilo de todo lo que comparto es hacer visible lo que Dios puso dentro tuyo. Por eso te acompaño con el Método Raíz: 4 pasos para mostrarte con orden, sin dejar de lado tu sensibilidad ni quién sos.
 🌼 Raíz: quién sos
 🌼 Voz: qué decís
 🌼 Presencia: cómo te mostrás

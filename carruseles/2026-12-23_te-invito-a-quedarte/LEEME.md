@@ -8,7 +8,7 @@ Arco: gancho + presentación → herida → giro → lo que soy hoy → hilo + M
 2. La herida: «Por mucho tiempo viví sin un propósito.» + «Sentía un vacío. Nada me llenaba.» + «Hasta que viví la depresión.» · puente: «Y ahí, algo cambió.»
 3. El giro: «Conocí a Jesús a través de la Biblia que heredé de mi papá.» + «Ahí mi propósito me fue entregado.» · puente: «Y empecé a verme distinto.»
 4. Lo que soy hoy: «Lo que otros pasan por alto, yo lo veo.» + plantas, flores, arte, ser solidaria · puente: «y entendí algo que quiero que te lleves»
-5. El hilo + Método Raíz (título grande) con Raíz, Voz, Presencia y Vuelo · puente: «¿Es para vos?»
+5. El hilo: «Hacer visible lo que Dios puso dentro tuyo.» + Método Raíz (título grande) con Raíz, Voz, Presencia y Vuelo · puente: «¿Es para vos?»
 6. ¿Para quién es?: 3 dolores + «Si te pasa, no estás sola.» + «Acá creás con orden y con tranquilidad.» · puente: «entonces, quedate»
 7. Cierre: «Un lugar para mujeres de fe con propósito.» + «No te enseño a vender. Te acompaño a ser.» + «Si sentís que este es tu lugar, quedate. Bienvenida. Seguime.»
 
