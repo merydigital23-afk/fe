@@ -1,27 +1,18 @@
-# Historias para avisar «Te invito a quedarte» (24 dic 2026)
+# Historias del 24 dic 2026: fusión (dashboard + avisar «Te invito a quedarte»)
 
-Estado: propuesta, esperando la aprobación de Marisol. Todavía no están diseñadas ni cargadas al dashboard.
-Hilo: hacer visible lo que Dios puso dentro de la persona. Público: mujeres sensibles con fe y propósito.
+Estado: propuesta + 5 tarjetas diseñadas, esperando la aprobación de Marisol. NO subidas a Drive ni al dashboard.
+Tarjetas en carruseles/2026-12-24_historias-te-invito-a-quedarte/ (slide-01..05.png, 1080x1920).
 
-## Historia 1 · Avisar que salió
-- Mostrar: la portada del carrusel (botón «compartir publicación»).
-- Texto: «Hoy te dejé algo muy mío en el feed: mi historia, y una invitación.»
-
-## Historia 2 · Lo que no se apaga
-- Mostrar: un momento real tuyo (tus plantas, la mesa de Navidad o tu mano con la Biblia). Sin pantalla.
-- Texto: «Si sos de las que se detienen en lo que otros pasan por alto… no lo apagues. Eso también es un don.»
-
-## Historia 3 · Una pregunta para ella
-- Mostrar: fondo liso color maíz o crema.
-- Texto: «¿Qué es lo que otros pasan por alto y vos sí ves?»
-- Sticker: caja de preguntas. Respondés las más lindas en otra historia.
-
-## Historia 4 · Invitación y Nochebuena
-- Mostrar: foto o video real tuyo, sencillo (una vela, una luz, tu casa).
-- Texto: «Armé un lugar para mujeres de fe con propósito. Si sentís que es tu lugar, quedate. Bienvenida. Feliz Nochebuena 🤍»
-- Sticker: botón o enlace a la publicación.
+## Orden fusionado (7 historias)
+1. Preparativos de Navidad (del dashboard, lo grabás vos): video tuyo en la cocina o armando la mesa. Texto: «Así estoy estos días: a full con los preparativos de Navidad».
+2. TARJETA 1 · Salió el carrusel: «Hoy te dejé algo muy mío en el feed.» + «mi historia, y una invitación» + «tocá la publicación». Sticker: compartir publicación.
+3. TARJETA 2 · Lo que no se apaga: «Si sos de las que se detienen en lo que otros pasan por alto… no lo apagues. Eso también es un don.»
+4. TARJETA 3 · Pregunta: «¿Qué es lo que otros pasan por alto y vos sí ves?» Sticker: caja de preguntas.
+5. TARJETA 4 · Quedate: «Armé un lugar para mujeres de fe con propósito. Si sentís que es tu lugar, quedate. Bienvenida.» Sticker: enlace a la publicación.
+6. «Y en medio de todo, estoy creando algo para vos. Todavía no te puedo contar qué es» (del dashboard, lo grabás vos): tus manos en el cuaderno o la compu, sin mostrar la pantalla.
+7. TARJETA 5 · Solo te adelanto: «te va a ayudar a crear contenido de una forma mucho más liviana.» + «¿Lo querés?» + «Feliz Nochebuena». Sticker: encuesta (Sí, lo necesito / Contame más).
 
 ## Notas
-- Publicar el carrusel primero y las historias a continuación (o dentro de la hora).
-- Sin urgencia, sin vender. No mencionar el Desafío Semilla acá: esta pieza es solo la invitación a quedarse.
-- El 24 ya tiene otra tanda en el dashboard (preparativos de Navidad y «algo que estoy creando»). Elegir cuál sale hoy, o espaciarlas, para no juntar dos tandas en Nochebuena.
+- Las historias 1 y 6 son tuyas (video real). Las otras 5 están diseñadas.
+- Siete en un día es mucho. Si querés aliviar: sacar la 4 (pregunta) o repartirlas mañana y hoy.
+- Publicar el carrusel primero. Sin urgencia, sin vender. No mencionar Semilla.
