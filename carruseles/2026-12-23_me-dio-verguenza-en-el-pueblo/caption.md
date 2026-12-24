@@ -1,8 +1,10 @@
-“Me da vergüenza que me vean en el pueblo.”
+“Me da vergüenza que me vean grabando videos en el pueblo.”
 
 🌿 Hoy alguien me dijo esto. Me quedé callada un segundo, porque me acordé de mí, hace 6 años: me pasaba exactamente lo mismo.
 
-Le dije que su propósito es más importante que ese miedo. Que el miedo se va achicando a medida que te animás, pero que necesita empezar y tenerse paciencia en el camino. Hace 6 años yo no tuve a nadie que me ayudara. Hoy eso es indispensable, y por eso le ofrecí mi ayuda.
+Le dije que un día te va a salir con naturalidad, y que las críticas dejan de importarte. El miedo también. Que tu propósito es más importante que ese miedo, y que emprender con propósito también es animarse a soltar las creencias que nos frenan. Pero necesitás empezar, y tenerte paciencia en el camino.
+
+Hace 6 años yo no tuve a nadie que me ayudara. Hoy eso es indispensable, y por eso le ofrecí mi ayuda.
 
 🤍 Si hoy sentís lo mismo, date el permiso de intentar. Dios está en cada paso que des, aunque no tengas el mapa completo.
 
