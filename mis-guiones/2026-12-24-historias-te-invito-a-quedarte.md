@@ -1,6 +1,6 @@
 # Historias del 24 dic 2026: fusión (dashboard + avisar «Te invito a quedarte»)
 
-Estado: propuesta + 6 tarjetas diseñadas, esperando la aprobación de Marisol. NO subidas a Drive ni al dashboard.
+Estado: tarjetas 1 a 5 aprobadas y subidas (Drive: CARRUSELES / Historias 24 dic - Te invito a quedarte; dashboard, 24 dic). La tarjeta 6 (Jesús vive) queda pendiente: Marisol lo piensa y avisa. NO subida.
 Tarjetas en carruseles/2026-12-24_historias-te-invito-a-quedarte/ (slide-01..06.png, 1080x1920).
 
 ## Orden fusionado (8 historias)
