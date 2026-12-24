@@ -15,3 +15,10 @@ Arco: gancho + presentación → herida → giro → lo que soy hoy → hilo + M
 Fotos: reales tuyas (Biblia de tu papá, su nota, ramo). Resto, stock de Freepik sin IA, con crédito en el caption. Sin recortes tuyos.
 
 Pendiente de aprobación de Marisol: no se publicó ni se subió a Drive/dashboard.
+
+## Publicación
+
+- Fecha elegida por Marisol: **hoy, 24 de diciembre de 2026**.
+- Aprobado por ella: diseño y todas las imágenes.
+- Subido a Drive: CARRUSELES / Te invito a quedarte.
+- Dashboard/calendario: pendiente de cargar por el chat que lo hace (o por ella).
