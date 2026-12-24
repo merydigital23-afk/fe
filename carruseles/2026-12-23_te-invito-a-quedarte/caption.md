@@ -21,4 +21,4 @@ Si sentís que este es tu lugar, quedate. Bienvenida. Seguime 🤍
 .
 #marcapersonal #mujeresdefe #propósito #mentoriademarca #soymarisolrojas
 
-Fotos de stock (Freepik, licencia gratuita con atribución): Freepik, magnific, wirestock y rawpixel.com. Las fotos de la Biblia y el ramo son tuyas.
+Fotos de stock (Freepik, licencia gratuita con atribución): Freepik, magnific, wirestock y rawpixel.com. Las fotos de la Biblia y el ramo son mías.
