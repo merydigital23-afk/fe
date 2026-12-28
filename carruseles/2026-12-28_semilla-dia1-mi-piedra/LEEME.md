@@ -2,6 +2,5 @@
 
 Pedida por Marisol el 28 dic 2026 (llamada). Estado: diseñada, pendiente de su aprobación. No subida a Drive ni al dashboard.
 
-Texto: «Hasta aquí me ayudó Dios: a animarme a crear un desafío, a reunir mujeres de fe y a liderar.»
-La oración la armé yo con sus palabras de la llamada («Dios me ayuda a animarme a crear un desafío y a reunir un grupo de mujeres con fe, con mucho para dar y liderar»). Ella puede corregirla.
+Texto (versión final, 28 dic 2026, enviada por la otra sesión con el OK de Marisol; reemplaza la primera): «Hasta aquí me ayudó Dios: me animé a dar el paso, a armar desafíos, a reunir mujeres con fe y a liderar.»
 Foto: piedra real en la arena, sin IA. Autor wirestock, Freepik (licencia gratuita con atribución).
