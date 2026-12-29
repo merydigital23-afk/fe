@@ -7,3 +7,6 @@ Estructura aprobada por Marisol (9 slides): 1 portada · 2 «que nadie se sumara
 Las frases puente («y lo hice igual», «pero antes no era así», etc.), «Todavía estás a tiempo de sumarte» y la semillita chica en la portada son agregados míos, pendientes de su OK. «20 mujeres» confirmado por ella.
 Foto del slide 7: piedra real de banco de fotos (autor wirestock, Freepik, licencia gratuita con atribución).
 Generador: scratchpad genF.py (no versionado).
+
+## Opción B (29 dic, pendiente de su elección)
+Portada con la foto de la reja y el río; la foto de los brazos arriba pasa al slide 6. Archivos en `opcion-B/`. Marisol confirmó que el grupo sigue abierto hasta el 1 de enero («Todavía estás a tiempo» queda).
