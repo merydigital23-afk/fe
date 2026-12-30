@@ -1,0 +1,7 @@
+{
+  "estilo": "subtitulos",
+  "fuente": "Anton",
+  "acento": "#F2C94C",
+  "gancho": { "grande": "NO HORNEES", "chica": "sin precalentar", "color_chica": "#E5484D", "hasta": 2.0 },
+  "claves": ["horno", "180", "hundido", "temperatura", "TORTA"]
+}

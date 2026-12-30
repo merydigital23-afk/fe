@@ -1,0 +1,84 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Carrusel de noticia · G02</title>
+<!-- BASE de la ficha G02 (HTML libre). Copia este archivo a la carpeta del carrusel como carrusel.html
+     y cambia SOLO: las imágenes (img/...), los textos, tu @ y, en la portada, --t (78 a 112 px) para que
+     el titular llene de 3 a 5 líneas. Las imágenes son REALES: las de la noticia (ver references/noticia.md)
+     y las tuyas. Duplica la slide «interna» o «aplicado» las veces que haga falta. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75,800;100,800&family=Inter:wght@500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#050509}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:#050509;color:#f4f1ea;font-family:Inter,sans-serif}
+.pie{position:absolute;left:70px;right:70px;bottom:46px;display:flex;justify-content:space-between;font-size:22px;font-weight:600;letter-spacing:3px;color:#a1a1aa;text-transform:uppercase}
+.txt{position:absolute;left:70px;right:70px}
+.eb{font-size:23px;font-weight:700;letter-spacing:5px;text-transform:uppercase;color:#F0B24A}
+.d{font-family:Archivo,sans-serif;font-weight:800;letter-spacing:-2px;line-height:1.02;color:#fff}
+.s{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;color:#efe7d8;letter-spacing:-1px}
+.g{color:#F0B24A}
+.body{font-size:34px;line-height:1.38;color:#e9e4da;font-weight:500}
+.hl{background:#F0B24A;color:#050509;padding:0 8px;font-weight:700}
+
+/* Imagen ARRIBA, a sangre, limpia. Solo se funde a negro en su borde de abajo: nunca un velo encima. */
+.img{position:absolute;left:0;right:0;top:0;overflow:hidden}
+.img::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(to top,#050509,rgba(5,5,9,0))}
+.img.sangre img{width:100%;height:100%;object-fit:cover}
+/* Capturas de pantalla: sobre blanco o crema, centradas y GRANDES (no del tamaño de una estampilla). */
+.img.blanca{background:#fff}
+.img.crema{background:#e9e1d4}
+.img.blanca img,.img.crema img{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);max-width:1000px;max-height:calc(100% - 80px);box-shadow:0 30px 70px rgba(0,0,0,.25)}
+.credito{position:absolute;right:24px;top:22px;z-index:2;background:rgba(5,5,9,.78);color:#f4f1ea;font-size:18px;font-weight:600;letter-spacing:1px;padding:8px 14px;border-radius:6px}
+
+/* Recuadro del ejemplo aplicado */
+.pide{border-left:6px solid #F0B24A;padding:6px 0 6px 28px}
+.pide .k{font-family:'Playfair Display',serif;font-style:italic;color:#F0B24A;font-size:36px}
+.pide .q{font-size:38px;line-height:1.3;font-weight:600;color:#fff}
+
+/* PORTADA: estilo de las páginas de noticias virales */
+.slide.portada{background:#000;color:#fff}
+.portada .foto{position:absolute;left:0;right:0;top:0;height:840px;background-size:cover;background-repeat:no-repeat;background-position:50% 30%}
+.portada .foto::after{content:"";position:absolute;left:0;right:0;bottom:0;height:170px;background:linear-gradient(to top,#000 4%,rgba(0,0,0,0))}
+.portada .firma{position:absolute;left:60px;right:60px;top:806px;display:flex;align-items:center;gap:18px;font-size:19px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#fff;white-space:nowrap}
+.portada .firma::before,.portada .firma::after{content:"";flex:1;height:2px;background:#fff}
+.portada .tit{position:absolute;left:44px;right:44px;top:852px;bottom:92px;display:flex;align-items:center;justify-content:center}
+.portada h1{font-family:Archivo,sans-serif;font-stretch:75%;font-weight:800;font-size:var(--t,96px);line-height:.98;letter-spacing:-1px;text-transform:uppercase;text-align:center;color:#fff;margin:0}
+.portada h1 b{font-weight:800;color:#F0B24A}
+.portada .desliza{position:absolute;left:0;right:0;bottom:44px;text-align:center;font-size:19px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#fff}
+
+/* CIERRE: mosaico con las imágenes del carrusel */
+.mos{position:absolute;left:0;right:0;top:0;height:700px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6px}
+.mos div{background-size:cover;background-position:50% 50%}
+</style></head><body>
+
+<!-- 1 · PORTADA: una sola imagen real (cara de quien protagoniza + logo oficial, o la imagen del anuncio) -->
+<section class="slide portada" style="--t:96px">
+  <div class="foto" style="background-image:url(img/portada.jpg)"></div>
+  <div class="firma">@tuusuario</div>
+  <div class="tit"><h1>Qué pasó en una frase <b>y por qué</b> le importa a tu clienta</h1></div>
+  <div class="desliza">Desliza para ver más</div>
+</section>
+
+<!-- 2 · INTERNA con foto a sangre (usa .img.blanca o .img.crema si es una captura de pantalla) -->
+<section class="slide">
+  <div class="img sangre" style="height:720px"><img src="img/foto-2.jpg" alt=""><span class="credito">Foto: fuente</span></div>
+  <div class="eb txt" style="top:770px">Qué pasó · fecha real</div>
+  <div class="d txt" style="top:820px;font-size:76px">Título corto <span class="s">con su remate</span></div>
+  <div class="body txt" style="top:1040px">Una o dos líneas, con <span class="hl">la parte clave</span> resaltada.</div>
+  <div class="pie"><span>@tuusuario</span><span>2</span></div>
+</section>
+
+<!-- 4 · APLICADO: un ejemplo concreto en tu rubro, con la imagen del resultado grande -->
+<section class="slide">
+  <div class="img crema" style="height:760px"><img src="img/ejemplo-1.jpg" alt=""></div>
+  <div class="eb txt" style="top:810px">Aplicado · 1 de 3 · para qué sirve</div>
+  <div class="pide txt" style="top:870px"><div class="k">Así se ve en tu rubro:</div><div class="q">«El ejemplo concreto, en una o dos líneas»</div></div>
+  <div class="pie"><span>@tuusuario</span><span>4</span></div>
+</section>
+
+<!-- ÚLTIMA · CIERRE con la acción -->
+<section class="slide">
+  <div class="mos"><div style="background-image:url(img/portada.jpg)"></div><div style="background-image:url(img/foto-2.jpg)"></div><div style="background-image:url(img/ejemplo-1.jpg)"></div><div style="background-image:url(img/foto-3.jpg)"></div></div>
+  <div class="eb txt" style="top:750px">Tu siguiente paso</div>
+  <div class="d txt" style="top:800px;font-size:92px">Comenta<br><span class="s g">PALABRA</span></div>
+  <div class="body txt" style="top:1060px">y te mando <span class="hl">lo que le das</span>: para qué le sirve hoy, en una línea.</div>
+  <div class="pie"><span>@tuusuario</span><span>8</span></div>
+</section>
+</body></html>

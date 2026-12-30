@@ -1,0 +1,18 @@
+{
+  "estilo": "notitas",
+  "fuente_mano": "Caveat",
+  "fuente_marcador": "Permanent Marker",
+  "acento": "#F2C94C",
+  "gancho": { "grande": "NO HORNEES", "chica": "sin precalentar", "color_chica": "#E5484D", "hasta": 2.0 },
+  "claves": ["horno", "180", "hundido", "TORTA"],
+  "notas": [
+    { "desde": 2.0, "hasta": 5.5, "texto": "se hunde por el horno frío", "subrayar": "frío", "lado": "arriba-izq", "color": "amarillo" },
+    { "desde": 9.0, "hasta": 13.0, "texto": "precalienta a 180 grados", "subrayar": "180", "lado": "arriba-der", "color": "rosa", "flecha": true },
+    { "desde": 18.5, "hasta": 22.0, "texto": "no abras la puerta", "subrayar": "puerta", "lado": "medio-izq", "color": "blanco" },
+    { "desde": 24.0, "hasta": 30.0, "texto": "comenta TORTA y te mando la receta", "subrayar": "TORTA", "lado": "arriba-izq", "color": "amarillo", "flecha": true }
+  ],
+  "polaroids": [
+    { "desde": 2.0, "hasta": 5.5, "img": "fotos/bizcocho-hundido.jpg", "pie": "el que se hundió", "lado": "arriba-der" },
+    { "desde": 9.0, "hasta": 13.0, "img": "fotos/perilla-180.jpg", "pie": "así, en 180", "lado": "arriba-izq" }
+  ]
+}
